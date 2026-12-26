@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎂 Happy Birthday!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════ BACKGROUND MUSIC ══════════
+       Replace "your-song.mp3" with your actual audio file name.
+       Place the audio file in the same folder as this HTML file.
+  ═══════════════════════════════════════ -->
+  <audio id="bgMusic" loop>
+    <source src="your-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Stars background -->
+  <div id="stars"></div>
+
+  <!-- Confetti container -->
+  <div id="confetti-container"></div>
+
+  <!-- Floating balloons -->
+  <div id="balloons"></div>
+
+  <!-- Main content -->
+  <div class="scene">
+
+    <h1 class="title" id="mainTitle">🎉 Happy Birthday! 🎉</h1>
+    <p class="subtitle" id="subMsg">Click a candle or press the button to make a wish!</p>
+
+    <!-- Cake -->
+    <div class="cake-wrapper">
+
+      <!-- Candles row -->
+      <div class="candles" id="candleRow">
+        <div class="candle" data-index="0">
+          <div class="flame-wrap"><div class="flame"></div><div class="flame-core"></div></div>
+          <div class="candle-body c1"></div>
+          <div class="candle-drip"></div>
+        </div>
+        <div class="candle" data-index="1">
+          <div class="flame-wrap"><div class="flame"></div><div class="flame-core"></div></div>
+          <div class="candle-body c2"></div>
+          <div class="candle-drip"></div>
+        </div>
+        <div class="candle" data-index="2">
+          <div class="flame-wrap"><div class="flame"></div><div class="flame-core"></div></div>
+          <div class="candle-body c3"></div>
+          <div class="candle-drip"></div>
+        </div>
+        <div class="candle" data-index="3">
+          <div class="flame-wrap"><div class="flame"></div><div class="flame-core"></div></div>
+          <div class="candle-body c4"></div>
+          <div class="candle-drip"></div>
+        </div>
+        <div class="candle" data-index="4">
+          <div class="flame-wrap"><div class="flame"></div><div class="flame-core"></div></div>
+          <div class="candle-body c5"></div>
+          <div class="candle-drip"></div>
+        </div>
+      </div>
+
+      <!-- Tier 1 (top) -->
+      <div class="tier tier1">
+        <div class="tier-top t1-top"></div>
+        <div class="tier-body t1-body">
+          <div class="decoration deco-stars"></div>
+        </div>
+      </div>
+
+      <!-- Tier 2 (middle) -->
+      <div class="tier tier2">
+        <div class="tier-top t2-top"></div>
+        <div class="tier-body t2-body">
+          <div class="dots-row">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier 3 (bottom) -->
+      <div class="tier tier3">
+        <div class="tier-top t3-top"></div>
+        <div class="tier-body t3-body">
+          <div class="banner">Happy Birthday</div>
+        </div>
+        <div class="tier-plate"></div>
+      </div>
+
+    </div><!-- /cake-wrapper -->
+
+    <!-- Controls -->
+    <div class="controls">
+      <button class="btn-blow" id="blowBtn">💨 Blow All Candles!</button>
+      <button class="btn-relight" id="relightBtn" style="display:none;">🔥 Relight Candles</button>
+      <button class="btn-music" id="musicBtn">🎵 Play Music</button>
+    </div>
+
+    <!-- Wish message -->
+    <div class="wish-msg" id="wishMsg"></div>
+
+  </div><!-- /scene -->
+
+  <script src="script.js"></script>
+</body>
+</html>
